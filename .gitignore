@@ -1,0 +1,36 @@
+# Build artifacts
+.build/
+DerivedData/
+*.dSYM/
+
+# macOS artifacts
+.DS_Store
+**/.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Package manager
+.swiftpm/
+Packages/
+
+# DMG build output (we keep the final .dmg for releases)
+# SyncVold-*.dmg
+
+# Thumbnails
+Thumbs.db
+ehthumbs.db
